@@ -18,7 +18,7 @@ GTA 5 Online external aimbot — silent aim for deathmatches and adversary modes
 
 ## Download
 
-[![Download v1.69](https://img.shields.io/badge/Download_v1.69-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/gta5aimbot)
+[![Download v1.69](https://img.shields.io/badge/Download_v1.69-ec4899?style=for-the-badge&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 > The archive password is shown on the download page.
 
